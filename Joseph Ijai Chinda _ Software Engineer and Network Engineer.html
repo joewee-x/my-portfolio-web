@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Joseph Ijai Chinda | Software Engineer and Network Engineer</title>
+<meta name="claude:search" content="Portfolio website of Joseph Ijai Chinda, software engineer and network engineer. Visitors browse projects, networking skills, volunteering and contact details, and can drag a 3D network globe.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--soft:#f1f5f9;--ink:#1e293b;--head:#142b45;--mute:#5b6b82;--blue:#2563eb;--cyan:#0ea5a4;box-sizing:border-box;color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0c1a2c;--soft:#132640;--ink:#dbe4f0;--head:#fff;--mute:#9db0c9;--blue:#77a5ff;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0c1a2c;--soft:#132640;--ink:#dbe4f0;--head:#fff;--mute:#9db0c9;--blue:#77a5ff;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;color:var(--head);line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.2rem,6vw,4rem);letter-spacing:-.02em}h2{font-size:1.7rem;margin-top:2.5rem}a{color:var(--blue)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;background:var(--bg);display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;padding:.8rem max(1rem,calc(50% - 530px));border-bottom:1px solid var(--soft)}
+nav a{text-decoration:none;color:var(--mute)}nav a[aria-current]{color:var(--head);border-bottom:2px solid var(--cyan)}
+main,footer{max-width:1100px;margin:auto;padding:1.5rem 1.2rem}
+section[data-p]{display:none}section.on{display:block;animation:in .4s}@keyframes in{from{opacity:0}}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:1rem;align-items:center}
+canvas{width:100%;aspect-ratio:1;background:radial-gradient(circle,#1d3d66,#0b182a 70%);border-radius:50%;cursor:grab;touch-action:pan-y}
+.btn{display:inline-block;padding:.65rem 1.1rem;margin:0 .5rem .5rem 0;border:1px solid var(--blue);border-radius:6px;text-decoration:none;font:600 1rem Inter,sans-serif;background:none;color:var(--blue);cursor:pointer}
+.fill{background:#2563eb;border-color:#2563eb;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.grid>div{border-top:3px solid var(--cyan);padding-top:.8rem}
+details{border-bottom:1px solid var(--soft);padding:1.1rem 0}summary{cursor:pointer;font:700 1.3rem Manrope,sans-serif;color:var(--head)}
+.time{border-left:2px solid var(--cyan);padding-left:1.4rem}.time>div{margin-bottom:1.8rem}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}.rv.seen{opacity:1;transform:none}
+[data-p=home] .grid>div{background:var(--soft);border-radius:10px;padding:1.2rem 1.3rem}
+[data-p=home]>h2+p{background:var(--soft);border-left:4px solid var(--cyan);border-radius:0 10px 10px 0;padding:1.2rem 1.4rem}
+.band{background:var(--soft);padding:1.5rem;border-radius:10px;margin-top:2rem}.mute{color:var(--mute)}
+@media(max-width:720px){.hero{grid-template-columns:1fr}canvas{max-width:340px;margin:auto}}
+@media(prefers-reduced-motion:reduce){section.on{animation:none}}
+</style></head><body>
+<nav aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#networking">Networking</a><a href="#volunteering">Volunteering &amp; leadership</a><a href="#contact">Contact</a></nav>
+<main>
+<section data-p="home">
+<div class="hero"><div><h1>Joseph Ijai Chinda</h1><h3>Software Engineer and Network Engineer</h3>
+<p>Building digital experiences. Connecting networks. I develop web applications and backend APIs, and study the technologies behind connected infrastructure. Based in Jos, Nigeria.</p>
+<a class="btn fill" href="#projects">View projects</a><a class="btn" href="#contact">Contact me</a></div>
+<canvas id="globe" width="600" height="600" role="img" aria-label="Rotating 3D network of connected nodes; drag to turn it"></canvas></div>
+<h2>What I work with</h2><div class="grid">
+<div><h3>Software</h3><p>React.js interfaces, Node.js and Express.js APIs, PostgreSQL databases.</p><a href="#projects">See the projects</a></div>
+<div><h3>Networking</h3><p>Routing, switching, VLANs and security. CCNA 200-301 examination passed.</p><a href="#networking">See networking skills</a></div>
+<div><h3>Community</h3><p>President of an NYSC community development service on drug and alcohol awareness.</p><a href="#volunteering">Read about it</a></div></div>
+<h2>A little about me</h2><p>I am a Computer and Communication Engineering graduate of Abubakar Tafawa Balewa University. My work brings together web development and computer networking, with hands-on ICT support experience from Devine International Academy, where I also taught Mathematics and Data Processing.</p><a href="#about">Read my story</a>
+<h2>Featured projects</h2><div class="grid">
+<div><h3>Meridian Healthcare Management System</h3><p>A full-stack healthcare application built with React.js, Tailwind CSS, Node.js, Express.js and PostgreSQL, with authentication.</p></div>
+<div><h3>Bank Application Backend</h3><p>An Express.js backend with registration, login, account numbers, PIN management and fund transfers.</p></div>
+<div><h3>Q4 Opinion Market</h3><p>Frontend development for a decentralized prediction market concept on the Quai Network.</p></div></div><p><a href="#projects">See all projects</a></p>
+<h2>Networking expertise</h2><div class="grid">
+<div><h3>Design addresses</h3><p>IPv4, IPv6, subnetting and VLSM, with DHCP and DNS.</p></div>
+<div><h3>Move traffic</h3><p>Static and dynamic routing, VLANs, trunking, EtherChannel and Spanning Tree Protocol.</p></div>
+<div><h3>Protect and troubleshoot</h3><p>Access control lists, wireless networking and network troubleshooting.</p></div></div>
+<h2>Volunteering highlight</h2><p>As President of the Drink IQ Community Development Service (January to July 2024), I organized community awareness campaigns and led secondary school outreach on alcohol and drug abuse.</p><a href="#volunteering">See my leadership work</a>
+<h2>Certifications and training</h2><div class="grid">
+<div><h3>Cisco CCNA 200-301</h3><p>Examination passed.</p></div>
+<div><h3>Data analysis</h3><p>Digital For All (2025) and 3MTT, NITDA (2024).</p></div>
+<div><h3>IT foundations</h3><p>English for IT 1, Cisco Networking Academy (2024), and a Diploma in Computer Maintenance and Space Technology (2013).</p></div></div>
+<div class="band"><h2 style="margin-top:0">Let’s work together</h2><p>I am looking for junior software engineering, network engineering and IT support opportunities.</p><a class="btn fill" href="#contact">Contact me</a></div>
+</section>
+
+<section data-p="about"><h1>About me</h1>
+<p>I studied Computer and Communication Engineering, a course that sits where software meets networks. I now build web applications and APIs, and I have passed the Cisco CCNA 200-301 examination.</p>
+<p>At Devine International Academy I taught Mathematics and Data Processing, helped manage the school website and looked after its computers. I am looking for a junior software, network or IT infrastructure role where I can keep building.</p>
+<h2>Milestones</h2><div class="time">
+<div><h3>2025</h3>Data Analysis (Intermediate), Digital For All</div>
+<div><h3>2024</h3>3MTT Data Analysis (NITDA) and English for IT 1 (Cisco Networking Academy)</div>
+<div><h3>2023 to 2024</h3>Teacher and Assistant ICT Director, Devine International Academy, Bauchi (NYSC)</div>
+<div><h3>2023</h3>B.Eng. Computer and Communication Engineering, Abubakar Tafawa Balewa University</div>
+<div><h3>2013</h3>Diploma in Computer Maintenance and Space Technology, National Center for Remote Sensing, Jos</div></div>
+<h2>Certification</h2><p>Cisco CCNA 200-301 Examination: Passed</p></section>
+
+<section data-p="projects"><h1>Projects</h1><p class="mute">Select a project to read about it. Screenshots, repository links and live demos are still to be added.</p>
+<details open><summary>Meridian Healthcare Management System</summary><p>A web application for healthcare management.</p><p><b>Built with:</b> React.js, Tailwind CSS, Node.js, Express.js, PostgreSQL.</p><p><b>Work done:</b> frontend and backend development, authentication, API integration, deployment and troubleshooting.</p></details>
+<details><summary>Bank Application Backend</summary><p>The server side of core banking tasks.</p><p><b>Built with:</b> Node.js, Express.js.</p><p><b>Features:</b> registration and login, account number generation, PIN management, transactions and fund transfers.</p></details>
+<details><summary>Q4 Opinion Market</summary><p>A decentralized prediction market concept on the Quai Network.</p><p><b>Work done:</b> frontend application development.</p></details>
+<details><summary>Todo REST API</summary><p>An API for managing tasks.</p><p><b>Built with:</b> Node.js, Express.js, with backend routing and application logic.</p></details>
+<h2>Software skills</h2><div class="grid">
+<div><h3>Frontend</h3>HTML5, CSS3, JavaScript, React.js, Tailwind CSS, Vite</div>
+<div><h3>Backend and data</h3>Node.js, Express.js, REST APIs, PostgreSQL, Sequelize ORM, database design, exposure to Redis</div>
+<div><h3>Tools</h3>Git, GitHub, Postman, VS Code, Linux, Vercel, Render</div></div></section>
+
+<section data-p="networking"><h1>Networking</h1><p>Cisco networking knowledge, supported by a pass in the CCNA 200-301 examination.</p><div class="grid">
+<div><h3>Addressing and services</h3>IPv4, IPv6, subnetting, VLSM, DHCP, DNS</div>
+<div><h3>Routing and switching</h3>Static and dynamic routing, VLANs, inter-VLAN routing, trunking, EtherChannel, STP</div>
+<div><h3>Wireless and security</h3>Wireless networking, Cisco Wireless LAN Controllers, ACLs, network security, troubleshooting</div></div></section>
+
+<section data-p="volunteering"><h1>Volunteering &amp; leadership</h1>
+<p>Technical work is one side of what I do. I also take responsibility in the community and work with others to reach people who need information.</p>
+<div class="time"><div><h2>President, Drink IQ Community Development Service</h2><p class="mute">NYSC, January to July 2024</p>
+<p>I led a voluntary service that raised awareness of the harm caused by alcohol and drug abuse.</p>
+<div class="grid"><div><h3>In communities</h3>Organized awareness campaigns in several communities on the dangers of alcohol and drug abuse.</div>
+<div><h3>In secondary schools</h3>Led outreach to students on the risks of underage drinking and substance misuse.</div></div>
+<div class="band mute">Activity photographs and results (schools visited, people reached) to be added.</div></div></div></section>
+
+<section data-p="contact"><h1>Contact me</h1><p>I am open to junior software engineering, network engineering and IT support opportunities.</p>
+<p><a href="mailto:Chindaijai49@gmail.com">Chindaijai49@gmail.com</a></p>
+<button class="btn fill" id="copy">Copy email address</button>
+<p class="mute">Jos, Nigeria. GitHub and LinkedIn links to be added.</p></section>
+</main>
+<footer class="mute">Joseph Ijai Chinda, Software Engineer and Network Engineer</footer>
+<script>
+const pages=[...document.querySelectorAll('[data-p]')];
+function route(){let h=location.hash.slice(1);if(!pages.some(p=>p.dataset.p===h))h='home';
+pages.forEach(p=>p.classList.toggle('on',p.dataset.p===h));
+document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('section h2,section .grid>div,section .band,section details,.time>div').forEach(el=>{if(el.parentElement.closest('.time>div'))return;el.classList.add('rv');io.observe(el)})}
+document.getElementById('copy').onclick=async e=>{try{await navigator.clipboard.writeText('Chindaijai49@gmail.com');e.target.textContent='Email address copied'}catch{e.target.textContent='Select the address above to copy'}};
+const c=document.getElementById('globe'),x=c.getContext('2d'),N=90;
+const pts=Array.from({length:N},(_,i)=>{const y=1-2*(i+.5)/N,r=Math.sqrt(1-y*y),a=i*2.39996;return[r*Math.cos(a),y,r*Math.sin(a)]});
+const links=[];pts.forEach((p,i)=>pts.forEach((q,j)=>{if(j>i&&Math.hypot(p[0]-q[0],p[1]-q[1],p[2]-q[2])<.48)links.push([i,j])}));
+let ry=0,rx=.35,drag,t=0;const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+c.onpointerdown=e=>{drag=[e.clientX,e.clientY];c.setPointerCapture(e.pointerId)};
+c.onpointerup=c.onpointercancel=()=>drag=null;
+c.onpointermove=e=>{if(!drag)return;ry+=(e.clientX-drag[0])/150;rx+=(e.clientY-drag[1])/150;drag=[e.clientX,e.clientY]};
+function draw(){requestAnimationFrame(draw);if(!c.offsetParent)return;if(!still&&!drag){ry+=.0025;t+=.004}
+x.clearRect(0,0,600,600);
+const v=pts.map(([a,b,d])=>{const X=a*Math.cos(ry)+d*Math.sin(ry),Z=d*Math.cos(ry)-a*Math.sin(ry),Y=b*Math.cos(rx)-Z*Math.sin(rx),z=b*Math.sin(rx)+Z*Math.cos(rx),s=230*(1+z*.18);return[300+X*s,300+Y*s,z]});
+links.forEach(([i,j],k)=>{const a=v[i],b=v[j],o=.12+(a[2]+b[2]+2)/8;x.strokeStyle=`rgba(90,160,255,${o})`;x.beginPath();x.moveTo(a[0],a[1]);x.lineTo(b[0],b[1]);x.stroke();
+if(k%17===0){const f=(t+k*.13)%1;x.fillStyle='#fff';x.fillRect(a[0]+(b[0]-a[0])*f-2,a[1]+(b[1]-a[1])*f-2,4,4)}});
+v.forEach(p=>{x.fillStyle=`rgba(45,212,210,${.4+(p[2]+1)*.3})`;x.beginPath();x.arc(p[0],p[1],3+p[2]*1.8,0,7);x.fill()})}
+draw();
+</script></body></html>
